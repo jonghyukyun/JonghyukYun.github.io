@@ -7,7 +7,12 @@
     "kind": "Conference",
     "authors": "Changgeon Kang, Dongjin Seo, Jonghyuk Yun, Seungbeom Park, Junyong Kim, and Jun Han",
     "venue": "IEEE Symposium on Security and Privacy (To appear)",
-    "links": [],
+    "links": [
+      {
+        "label": "paper",
+        "url": "https://store.computer.org/csdl/proceedings-article/sp/2027/553600a981/2lvCUSUXOlW"
+      }
+    ],
     "media": [],
     "award": "",
     "image": "/images/publications/scatterpin.png",
