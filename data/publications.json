@@ -6,7 +6,7 @@
     "title": "ScatterPIN: PIN Inference Attack on Touch Keypad Door Locks via RF Backscatter Side Channel",
     "kind": "Conference",
     "authors": "Changgeon Kang, Dongjin Seo, Jonghyuk Yun, Seungbeom Park, Junyong Kim, and Jun Han",
-    "venue": "IEEE Symposium on Security and Privacy (To appear)",
+    "venue": "IEEE Symposium on Security and Privacy",
     "links": [
       {
         "label": "paper",
@@ -20,6 +20,28 @@
     "highlight_venue": true,
     "recognitions": [],
     "description": "Inferring PINs entered on touch keypad door locks through an RF backscatter side channel."
+  },
+  {
+    "year": "2027",
+    "tag": "IEEE TIFS",
+    "title": "DeTrigger: A Gradient-Centric Approach to Backdoor Attack Mitigation in Federated Learning",
+    "kind": "Journal",
+    "authors": "Kichang Lee, Yujin Shin, Jonghyuk Yun, Jun Han, Songkuk Kim*, and JeongGil Ko*",
+    "venue": "IEEE Transactions on Information Forensics and Security (To appear)",
+    "author_note": "* Co-corresponding authors",
+    "links": [
+      {
+        "label": "arXiv preprint",
+        "url": "https://arxiv.org/abs/2411.12220"
+      }
+    ],
+    "media": [],
+    "award": "",
+    "slug": "detrigger",
+    "highlight_venue": true,
+    "recognitions": [],
+    "description": "Mitigating backdoor attacks in federated learning through gradient analysis, trigger isolation, and targeted model weight pruning.",
+    "image": "/images/publications/detrigger.png"
   },
   {
     "year": "2026",
