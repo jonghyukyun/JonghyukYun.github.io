@@ -22,14 +22,18 @@
     "description": "Inferring PINs entered on touch keypad door locks through an RF backscatter side channel."
   },
   {
-    "year": "2027",
+    "year": "2026",
     "tag": "IEEE TIFS",
     "title": "DeTrigger: A Gradient-Centric Approach to Backdoor Attack Mitigation in Federated Learning",
     "kind": "Journal",
     "authors": "Kichang Lee, Yujin Shin, Jonghyuk Yun, Jun Han, Songkuk Kim*, and JeongGil Ko*",
-    "venue": "IEEE Transactions on Information Forensics and Security (To appear)",
+    "venue": "IEEE Transactions on Information Forensics and Security",
     "author_note": "* Co-corresponding authors",
     "links": [
+      {
+        "label": "paper",
+        "url": "https://ieeexplore.ieee.org/document/11854600"
+      },
       {
         "label": "arXiv preprint",
         "url": "https://arxiv.org/abs/2411.12220"
